@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  /* ANEW brand system — configurable at runtime via site settings */
+  --color-navy: #292F58;
+  --color-deep: #1E2340;
+  --color-crimson: #E65B91;
+  --color-crimson-dark: #D3417A;
+  --color-softred: #FCEAF1;
+  --color-sky: #B4C9E0;
+  --color-sky-soft: #EAF1F8;
+  --color-lavender: #7E819D;
+  --color-lavender-soft: #EFF1F7;
+  --color-mist: #F4F6FA;
+  --color-slate2: #7E819D;
+  --color-ink: #202641;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: var(--font-body); background: #F4F6FA; color: #202641; -webkit-font-smoothing: antialiased; }
+.font-display { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.015em; }
+::selection { background: #E65B91; color: #fff; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+input, select, textarea { outline: none; }
+input:focus, select:focus, textarea:focus { border-color: #E65B91 !important; box-shadow: 0 0 0 3px rgba(230, 91, 145, 0.14); }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fadeUp .65s cubic-bezier(.22,1,.36,1) both; }
+@keyframes slideIn { from { transform: translateX(-100%); } to { transform: none; } }
+.slide-in { animation: slideIn .35s cubic-bezier(.22,1,.36,1) both; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.floaty { animation: floaty 7s ease-in-out infinite; }
+.hero-glow { background: radial-gradient(circle at 70% 30%, rgba(180,201,224,.55), transparent 62%), radial-gradient(circle at 20% 80%, rgba(230,91,145,.12), transparent 55%); }
+.petal-mark { position: absolute; border-radius: 9999px 9999px 9999px 0; opacity: .5; }
+.card-hover { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 26px 60px rgba(41,47,88,.14); }
+.prose-link a { color: #E65B91; text-decoration: underline; text-underline-offset: 3px; }
